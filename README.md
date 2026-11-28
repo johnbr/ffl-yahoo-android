@@ -128,6 +128,9 @@ six hours, and offers a newer version in a strip above the tabs; Settings → Ab
 which asks you to confirm. The first time, Android also asks you to allow the app under "Install
 unknown apps". Obtainium (`https://github.com/johnbr/ffl-yahoo-android`) still works if you prefer it.
 
+A Google Play build (the `play` flavor) is in preparation; Play updates that one, so it has no in-app
+updater. See [docs/play-store](docs/play-store/README.md) and the [privacy policy](docs/privacy.md).
+
 On first launch, paste your league id or the league's URL. The id is `802904` in
 `https://football.fantasysports.yahoo.com/f1/802904`. Then pick your team.
 
@@ -137,12 +140,13 @@ On first launch, paste your league id or the league's URL. The id is `802904` in
 core/   pure Kotlin/JVM: the engine (parsers, scoring, play synthesis, pending plays, banners,
         state shaping, the polling engine), ported from the integration's Python
 app/    Android: Compose UI, live-mode service, notifications, Glance widget
+        (src/github and src/play hold the two distribution flavors' manifests)
 tools/  parity_dump.py, which writes the golden files the engine is tested against
 ```
 
 ```bash
 ./gradlew :core:test                    # engine tests, no Android SDK needed (add -PcoreOnly without one)
-./gradlew :app:lintDebug :app:assembleDebug
+./gradlew :app:lintGithubDebug :app:assembleGithubDebug   # or …Play…
 ```
 
 The engine is held to the integration's own behaviour. `tools/parity_dump.py` runs the integration's

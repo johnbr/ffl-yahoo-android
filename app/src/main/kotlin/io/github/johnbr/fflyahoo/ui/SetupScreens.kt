@@ -244,7 +244,16 @@ fun SettingsScreen(vm: MainViewModel, settings: AppSettings, onBack: () -> Unit,
                 fontSize = 13.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
-            UpdateSection(BuildConfig.VERSION_NAME)
+            if (BuildConfig.SELF_UPDATE) {
+                UpdateSection(BuildConfig.VERSION_NAME)
+            } else {
+                Text(
+                    "Version ${BuildConfig.VERSION_NAME}",
+                    Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+                    fontSize = 13.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             Spacer(Modifier.height(24.dp))
         }
     }

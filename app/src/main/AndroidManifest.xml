@@ -1,21 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Yahoo's anonymous GameChannel feeds, ESPN's anonymous fantasy API, and GitHub for updates. -->
+    <!-- Yahoo's anonymous GameChannel feeds and ESPN's anonymous fantasy API (and, in the github
+         flavor, GitHub for updates). -->
     <uses-permission android:name="android.permission.INTERNET" />
 
-    <!-- Self-update: installs a newer release's APK from GitHub, after Android's own confirmation. -->
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-
     <!-- Live mode: a foreground service through a game window, started by an exact alarm before
-         kickoff, with scoring alerts. -->
+         kickoff, with scoring alerts. The exact-alarm permission is per flavor (src/github, src/play). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
-    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
-    <uses-permission
-        android:name="android.permission.SCHEDULE_EXACT_ALARM"
-        android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
     <application
@@ -58,10 +52,6 @@
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
             </intent-filter>
         </receiver>
-
-        <receiver
-            android:name=".update.InstallReceiver"
-            android:exported="false" />
 
         <receiver
             android:name=".widget.MatchupWidgetReceiver"

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The GitHub-release APK: it updates itself, and holds USE_EXACT_ALARM (granted at install; Play
+     restricts it to alarm-clock and calendar apps, so the play flavor does without it). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Self-update: installs a newer release's APK from GitHub, after Android's own confirmation. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+
+    <application>
+        <receiver
+            android:name=".update.InstallReceiver"
+            android:exported="false" />
+    </application>
+</manifest>

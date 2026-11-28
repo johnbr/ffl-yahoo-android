@@ -50,7 +50,7 @@ jobs:
       - if: matrix.build-mode == 'manual'
         name: Build
         # No build cache and no configuration cache: CodeQL must see every source compiled.
-        run: ./gradlew --no-daemon --no-build-cache --no-configuration-cache :core:compileKotlin :app:compileDebugKotlin
+        run: ./gradlew --no-daemon --no-build-cache --no-configuration-cache :core:compileKotlin :app:compileGithubDebugKotlin :app:compilePlayDebugKotlin
       - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
         with:
           category: "/language:${{ matrix.language }}"

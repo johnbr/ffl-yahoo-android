@@ -48,6 +48,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.johnbr.fflyahoo.BuildConfig
 import io.github.johnbr.fflyahoo.core.engine.LeagueEngine
 import io.github.johnbr.fflyahoo.core.engine.LeagueUi
 import io.github.johnbr.fflyahoo.core.present.Present
@@ -97,7 +98,7 @@ fun MainScreen(settings: AppSettings, ui: LeagueUi?, engine: LeagueEngine?, vm: 
             PrimaryTabRow(selectedTabIndex = tabs.indexOf(tab)) {
                 tabs.forEach { t -> Tab(selected = t == tab, onClick = { tab = t }, text = { Text(t.label) }) }
             }
-            UpdateBanner()
+            if (BuildConfig.SELF_UPDATE) UpdateBanner()
             ui?.error?.let { ErrorStrip(it, ui.updatedAt) }
             ui?.liveRefused?.let { (since, retryAt) -> RefusedStrip(since, retryAt) }
             var refreshing by remember { mutableStateOf(false) }

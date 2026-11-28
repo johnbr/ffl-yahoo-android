@@ -15,6 +15,7 @@ import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.johnbr.fflyahoo.BuildConfig
 import io.github.johnbr.fflyahoo.app
 
 class MainActivity : ComponentActivity() {
@@ -49,7 +50,7 @@ class MainActivity : ComponentActivity() {
         super.onStart()
         app.hub.acquire(OWNER)
         app.hub.refreshNow()
-        app.updater.checkIfDue()
+        if (BuildConfig.SELF_UPDATE) app.updater.checkIfDue()
     }
 
     override fun onStop() {
