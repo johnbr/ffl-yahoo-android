@@ -37,6 +37,22 @@ android {
         }
     }
 
+    // Two builds that differ only in how they are installed and updated. "github" is the APK attached
+    // to each GitHub release: it updates itself from there and may use USE_EXACT_ALARM. "play" is the
+    // Google Play bundle: Play updates it (an app on Play may not update itself), and it asks for exact
+    // alarms with SCHEDULE_EXACT_ALARM, which Play allows outside alarm-clock and calendar apps.
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            buildConfigField("boolean", "SELF_UPDATE", "true")
+        }
+        create("play") {
+            dimension = "distribution"
+            buildConfigField("boolean", "SELF_UPDATE", "false")
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
