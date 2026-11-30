@@ -14,7 +14,11 @@ fun versionCodeOf(version: String): Int {
 
 android {
     namespace = "io.github.johnbr.fflyahoo"
-    compileSdk = 37
+    // Compile against the newest stable SDK (newer libraries, such as Compose 1.13, need 37.1 or
+    // later). targetSdk stays 37, so runtime behaviour is unchanged.
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "io.github.johnbr.fflyahoo"
