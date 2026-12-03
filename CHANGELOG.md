@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.32.1](https://github.com/johnbr/ffl-yahoo-android/compare/v0.32.0...v0.32.1) (2026-12-03)
+
+
+### Miscellaneous Chores
+
+* release 0.32.1 ([#124](https://github.com/johnbr/ffl-yahoo-android/issues/124)) ([c342779](https://github.com/johnbr/ffl-yahoo-android/commit/c34277914b2ca95519785de143b96f482602f0d1))
+
 ## [0.32.0](https://github.com/johnbr/ffl-yahoo-android/compare/v0.31.0...v0.32.0) (2026-11-27)
 
 
