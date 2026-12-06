@@ -29,6 +29,8 @@ data class Player(
     val status: String = "",
     /** What the player is on pace for — see [io.github.johnbr.fflyahoo.core.relay.Relay.liveProjection]. */
     val liveProjected: Double? = null,
+    /** Still-to-come spread, squared — see [io.github.johnbr.fflyahoo.core.relay.Relay.remainingVariance]. */
+    val remainingVar: Double = 0.0,
     /** Kickoff of this player's NFL game, epoch seconds. */
     val kickoff: Long? = null,
     /** `pre` / `in` / `post` / `delayed` / `unknown` — from the relay's status letter. */
@@ -47,7 +49,7 @@ data class Team(
     val liveProjected: Double? = null,
     /** Starters whose game has not finished. Zero on both sides makes the result final. */
     val remaining: Int? = null,
-    /** Sum of squares of the starters' still-to-come projections — the win probability's spread. */
+    /** The starters' [Player.remainingVar], summed — the win probability's spread. */
     val remainingVar: Double = 0.0,
     /** The season's record going into this week, `3-1` (`3-1-1` with a tie); null when the tier has none. */
     val record: String? = null,

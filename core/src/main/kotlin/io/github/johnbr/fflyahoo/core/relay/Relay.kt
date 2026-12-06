@@ -148,10 +148,35 @@ object Relay {
         return maxOf(0.0, minOf(1.0, remaining / GAME_MINUTES))
     }
 
-    /** `live = points_so_far + original_projection * fraction_of_game_remaining`. */
-    fun liveProjection(points: Double?, projected: Double?, game: GameState?): Double? {
+    /**
+     * Points a D/ST holds from the opening snap: the league's "0 points allowed" band. Its points already
+     * include the band and its projection counts it too, so it comes out of the projection before that is
+     * pro-rated. Zero for anyone else, and outside a running game. Port of `yahoo_redzone.banked_at_kickoff`.
+     */
+    fun bankedAtKickoff(game: GameState?, defense: Boolean, modifiers: Map<String, Double>): Double {
+        if (!defense || game == null || (game.state != "in" && game.state != "delayed")) return 0.0
+        return modifiers["pointsAllowed0"] ?: 0.0
+    }
+
+    /**
+     * `live = points_so_far + (original_projection - banked) * fraction_of_game_remaining`. [banked] is
+     * non-zero only for a D/ST in a running game — fitted to Yahoo's app on 2026-12-06 (Broncos D/ST, 12.7
+     * points at Q3 12:32 on 21.49: Yahoo 17.97).
+     */
+    fun liveProjection(points: Double?, projected: Double?, game: GameState?, banked: Double = 0.0): Double? {
         if (projected == null) return points?.let { Py.round(it, 2) }
-        return Py.round((points ?: 0.0) + projected * remainingFraction(game), 2)
+        val ahead = maxOf(0.0, projected - banked) * remainingFraction(game)
+        return Py.round((points ?: 0.0) + ahead, 2)
+    }
+
+    /**
+     * How far a player's still-to-come points could swing, squared (before the CV). Variance — not the
+     * deviation — shrinks in proportion to the time left. Port of `yahoo_redzone.remaining_variance`.
+     */
+    fun remainingVariance(projected: Double?, game: GameState?, banked: Double = 0.0): Double {
+        if (projected == null) return 0.0
+        val whole = maxOf(0.0, projected - banked)
+        return whole * whole * remainingFraction(game)
     }
 
     /** A scalar that changes whenever a live game visibly moves. */
