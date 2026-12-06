@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.32.2](https://github.com/johnbr/ffl-yahoo-android/compare/v0.32.1...v0.32.2) (2026-12-06)
+
+
+### Bug Fixes
+
+* match Yahoo's live D/ST projection and win probability ([#126](https://github.com/johnbr/ffl-yahoo-android/issues/126)) ([b2de977](https://github.com/johnbr/ffl-yahoo-android/commit/b2de97739a658cbf76a54716f08e50cb285faf6a))
+
 ## [0.32.1](https://github.com/johnbr/ffl-yahoo-android/compare/v0.32.0...v0.32.1) (2026-12-03)
 
 
