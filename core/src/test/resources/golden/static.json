@@ -8109,7 +8109,7 @@
          "status": ""
         }
        ],
-       "live_projected": 139.4,
+       "live_projected": 134.43,
        "name": "Play Action",
        "points": 9.0,
        "projected": 138.5,
@@ -8257,7 +8257,7 @@
          "game_state": "in",
          "has_ball": false,
          "kickoff": 1788999600,
-         "live_projected": 17.02,
+         "live_projected": 12.05,
          "name": "Seahawks",
          "nfl_team": "Sea",
          "player_id": "100026",
@@ -8919,7 +8919,7 @@
       "team_id": "5"
      },
      "opponent": {
-      "live_projected": 139.4,
+      "live_projected": 134.43,
       "name": "Play Action",
       "points": 9.0,
       "projected": 138.5,
@@ -8956,7 +8956,7 @@
      "index": 4,
      "matchup_id": "w1.m4",
      "me": {
-      "live_projected": 139.4,
+      "live_projected": 134.43,
       "name": "Play Action",
       "points": 9.0,
       "projected": 138.5,
@@ -9469,7 +9469,7 @@
       "index": 1,
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5275
+      "win_prob": 0.5273
      },
      {
       "away": {
@@ -9495,7 +9495,7 @@
       "index": 2,
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4545
+      "win_prob": 0.4549
      },
      {
       "away": {
@@ -9521,11 +9521,11 @@
       "index": 3,
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6025
+      "win_prob": 0.6015
      },
      {
       "away": {
-       "live_projected": 139.4,
+       "live_projected": 134.43,
        "name": "Play Action",
        "points": 9.0,
        "projected": 138.5,
@@ -9547,7 +9547,7 @@
       "index": 4,
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4259
+      "win_prob": 0.4688
      },
      {
       "away": {
@@ -9572,7 +9572,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4339
+      "win_prob": 0.434
      }
     ],
     "partial": false,

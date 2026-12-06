@@ -137,13 +137,15 @@ object Seed {
         val game = if (nflTeam in heldOver) null else games[nflTeam]
         val projected = optFloat(entry["projectedPoints"])
         val points = if (stats.isNotEmpty()) Scoring.score(stats, modifiers) else 0.0
+        val banked = Relay.bankedAtKickoff(game, isDefense(entry, meta), modifiers)
         return Player(
             playerId = strOr(entry["id"]),
             name = if (truthy(meta["name"])) pyStr(meta["name"]!!) else strOr(entry["id"]),
             slot = strOr(entry["position"]),
             points = points,
             projected = projected,
-            liveProjected = Relay.liveProjection(points, projected, game),
+            liveProjected = Relay.liveProjection(points, projected, game, banked),
+            remainingVar = Py.round(Relay.remainingVariance(projected, game, banked), 4),
             statLine = Scoring.statLine(stats),
             gameNote = game?.noteFor(nflTeam) ?: if (bye) "Bye" else "",
             kickoff = game?.let { Relay.epoch(it.startTime) },
@@ -202,13 +204,7 @@ object Seed {
             liveProjected = live,
             // "in" and "delayed" can still move the score; a missing game (`unknown`) does not.
             remaining = starters.count { it.gameState in setOf("pre", "in", "delayed") },
-            remainingVar = Py.round(
-                Py.sumOf(starters) {
-                    val left = maxOf(0.0, (it.liveProjected ?: 0.0) - (it.points ?: 0.0))
-                    left * left
-                },
-                4,
-            ),
+            remainingVar = Py.round(Py.sumOf(starters) { it.remainingVar }, 4),
             record = record(team),
         )
     }

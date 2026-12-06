@@ -1802,7 +1802,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4606
+      "win_prob": 0.4608
      },
      {
       "away": {
@@ -1827,11 +1827,11 @@
       },
       "index": 3,
       "matchup_id": "w1.m3",
-      "win_prob": 0.5639
+      "win_prob": 0.5634
      },
      {
       "away": {
-       "live_projected": 134.68,
+       "live_projected": 127.05,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -1852,7 +1852,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4126
+      "win_prob": 0.4756
      },
      {
       "away": {
@@ -1877,7 +1877,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.449
+      "win_prob": 0.4491
      }
     ],
     "partial": false,
@@ -2935,7 +2935,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5111
+      "win_prob": 0.511
      },
      {
       "away": {
@@ -2960,7 +2960,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4593
+      "win_prob": 0.4595
      },
      {
       "away": {
@@ -2985,11 +2985,11 @@
       },
       "index": 3,
       "matchup_id": "w1.m3",
-      "win_prob": 0.5622
+      "win_prob": 0.5618
      },
      {
       "away": {
-       "live_projected": 134.5,
+       "live_projected": 126.98,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -3010,7 +3010,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4119
+      "win_prob": 0.4741
      },
      {
       "away": {
@@ -3035,7 +3035,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4484
+      "win_prob": 0.4485
      }
     ],
     "partial": false,
@@ -4128,7 +4128,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5111
+      "win_prob": 0.511
      },
      {
       "away": {
@@ -4153,7 +4153,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4593
+      "win_prob": 0.4595
      },
      {
       "away": {
@@ -4178,11 +4178,11 @@
       },
       "index": 3,
       "matchup_id": "w1.m3",
-      "win_prob": 0.5622
+      "win_prob": 0.5618
      },
      {
       "away": {
-       "live_projected": 134.5,
+       "live_projected": 126.98,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -4203,7 +4203,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4119
+      "win_prob": 0.4741
      },
      {
       "away": {
@@ -4228,7 +4228,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4484
+      "win_prob": 0.4485
      }
     ],
     "partial": false,
@@ -5329,7 +5329,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.459
+      "win_prob": 0.4592
      },
      {
       "away": {
@@ -5354,11 +5354,11 @@
       },
       "index": 3,
       "matchup_id": "w1.m3",
-      "win_prob": 0.562
+      "win_prob": 0.5616
      },
      {
       "away": {
-       "live_projected": 134.47,
+       "live_projected": 126.97,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -5379,7 +5379,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4118
+      "win_prob": 0.4738
      },
      {
       "away": {
@@ -6556,7 +6556,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.459
+      "win_prob": 0.4592
      },
      {
       "away": {
@@ -6600,11 +6600,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6374
+      "win_prob": 0.6364
      },
      {
       "away": {
-       "live_projected": 134.47,
+       "live_projected": 126.97,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -6625,7 +6625,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4118
+      "win_prob": 0.4738
      },
      {
       "away": {
@@ -7778,7 +7778,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5108
+      "win_prob": 0.5107
      },
      {
       "away": {
@@ -7803,7 +7803,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4589
+      "win_prob": 0.4591
      },
      {
       "away": {
@@ -7847,11 +7847,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6372
+      "win_prob": 0.6362
      },
      {
       "away": {
-       "live_projected": 134.45,
+       "live_projected": 126.96,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -7872,7 +7872,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4117
+      "win_prob": 0.4737
      },
      {
       "away": {
@@ -9024,7 +9024,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5108
+      "win_prob": 0.5107
      },
      {
       "away": {
@@ -9049,7 +9049,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4589
+      "win_prob": 0.4591
      },
      {
       "away": {
@@ -9093,11 +9093,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6372
+      "win_prob": 0.6362
      },
      {
       "away": {
-       "live_projected": 134.45,
+       "live_projected": 126.96,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -9118,7 +9118,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4117
+      "win_prob": 0.4737
      },
      {
       "away": {
@@ -10296,7 +10296,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4586
+      "win_prob": 0.4588
      },
      {
       "away": {
@@ -10340,11 +10340,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6369
+      "win_prob": 0.6359
      },
      {
       "away": {
-       "live_projected": 134.42,
+       "live_projected": 126.95,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -10365,7 +10365,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4115
+      "win_prob": 0.4733
      },
      {
       "away": {
@@ -10390,7 +10390,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4481
+      "win_prob": 0.4482
      }
     ],
     "partial": false,
@@ -11542,7 +11542,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4586
+      "win_prob": 0.4588
      },
      {
       "away": {
@@ -11586,11 +11586,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6369
+      "win_prob": 0.6359
      },
      {
       "away": {
-       "live_projected": 134.42,
+       "live_projected": 126.95,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -11611,7 +11611,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4115
+      "win_prob": 0.4733
      },
      {
       "away": {
@@ -11636,7 +11636,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4481
+      "win_prob": 0.4482
      }
     ],
     "partial": false,
@@ -12764,7 +12764,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5093
+      "win_prob": 0.5092
      },
      {
       "away": {
@@ -12789,7 +12789,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4573
+      "win_prob": 0.4575
      },
      {
       "away": {
@@ -12833,11 +12833,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6355
+      "win_prob": 0.6345
      },
      {
       "away": {
-       "live_projected": 134.25,
+       "live_projected": 126.89,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -12858,7 +12858,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4108
+      "win_prob": 0.4718
      },
      {
       "away": {
@@ -12883,7 +12883,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4475
+      "win_prob": 0.4476
      }
     ],
     "partial": false,
@@ -14010,7 +14010,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5093
+      "win_prob": 0.5092
      },
      {
       "away": {
@@ -14035,7 +14035,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4573
+      "win_prob": 0.4575
      },
      {
       "away": {
@@ -14079,11 +14079,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6355
+      "win_prob": 0.6345
      },
      {
       "away": {
-       "live_projected": 134.25,
+       "live_projected": 126.89,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -14104,7 +14104,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4108
+      "win_prob": 0.4718
      },
      {
       "away": {
@@ -14129,7 +14129,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4475
+      "win_prob": 0.4476
      }
     ],
     "partial": false,
@@ -15282,7 +15282,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4559
+      "win_prob": 0.4562
      },
      {
       "away": {
@@ -15326,11 +15326,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.634
+      "win_prob": 0.633
      },
      {
       "away": {
-       "live_projected": 134.06,
+       "live_projected": 126.82,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -15351,7 +15351,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4101
+      "win_prob": 0.4702
      },
      {
       "away": {
@@ -15376,7 +15376,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4468
+      "win_prob": 0.4469
      }
     ],
     "partial": false,
@@ -16528,7 +16528,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4559
+      "win_prob": 0.4562
      },
      {
       "away": {
@@ -16572,11 +16572,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.634
+      "win_prob": 0.633
      },
      {
       "away": {
-       "live_projected": 134.06,
+       "live_projected": 126.82,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -16597,7 +16597,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4101
+      "win_prob": 0.4702
      },
      {
       "away": {
@@ -16622,7 +16622,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4468
+      "win_prob": 0.4469
      }
     ],
     "partial": false,
@@ -17775,7 +17775,7 @@
       },
       "index": 2,
       "matchup_id": "w1.m2",
-      "win_prob": 0.4548
+      "win_prob": 0.455
      },
      {
       "away": {
@@ -17819,11 +17819,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6328
+      "win_prob": 0.6318
      },
      {
       "away": {
-       "live_projected": 133.92,
+       "live_projected": 126.76,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -17844,7 +17844,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4094
+      "win_prob": 0.4689
      },
      {
       "away": {
@@ -17869,7 +17869,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4463
+      "win_prob": 0.4464
      }
     ],
     "partial": false,
@@ -19075,7 +19075,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4693
+      "win_prob": 0.4695
      },
      {
       "away": {
@@ -19119,11 +19119,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6328
+      "win_prob": 0.6318
      },
      {
       "away": {
-       "live_projected": 133.92,
+       "live_projected": 126.76,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -19144,7 +19144,7 @@
       },
       "index": 4,
       "matchup_id": "w1.m4",
-      "win_prob": 0.4094
+      "win_prob": 0.4689
      },
      {
       "away": {
@@ -19169,7 +19169,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4463
+      "win_prob": 0.4464
      }
     ],
     "partial": false,
@@ -20410,7 +20410,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.468
+      "win_prob": 0.4682
      },
      {
       "away": {
@@ -20454,11 +20454,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6314
+      "win_prob": 0.6303
      },
      {
       "away": {
-       "live_projected": 133.74,
+       "live_projected": 126.69,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -20498,7 +20498,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4385
+      "win_prob": 0.4976
      },
      {
       "away": {
@@ -20523,7 +20523,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4457
+      "win_prob": 0.4458
      }
     ],
     "partial": false,
@@ -21762,7 +21762,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.468
+      "win_prob": 0.4682
      },
      {
       "away": {
@@ -21806,11 +21806,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6314
+      "win_prob": 0.6303
      },
      {
       "away": {
-       "live_projected": 133.74,
+       "live_projected": 126.69,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -21850,7 +21850,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4385
+      "win_prob": 0.4976
      },
      {
       "away": {
@@ -21875,7 +21875,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4457
+      "win_prob": 0.4458
      }
     ],
     "partial": false,
@@ -23115,7 +23115,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4669
+      "win_prob": 0.4671
      },
      {
       "away": {
@@ -23159,11 +23159,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6301
+      "win_prob": 0.629
      },
      {
       "away": {
-       "live_projected": 133.6,
+       "live_projected": 126.64,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -23203,7 +23203,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4378
+      "win_prob": 0.4963
      },
      {
       "away": {
@@ -24467,7 +24467,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4669
+      "win_prob": 0.4671
      },
      {
       "away": {
@@ -24511,11 +24511,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6301
+      "win_prob": 0.629
      },
      {
       "away": {
-       "live_projected": 133.6,
+       "live_projected": 126.64,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -24555,7 +24555,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4378
+      "win_prob": 0.4963
      },
      {
       "away": {
@@ -25820,7 +25820,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4655
+      "win_prob": 0.4657
      },
      {
       "away": {
@@ -25864,11 +25864,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6286
+      "win_prob": 0.6275
      },
      {
       "away": {
-       "live_projected": 133.42,
+       "live_projected": 126.57,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -25908,7 +25908,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4371
+      "win_prob": 0.4948
      },
      {
       "away": {
@@ -27172,7 +27172,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4655
+      "win_prob": 0.4657
      },
      {
       "away": {
@@ -27216,11 +27216,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6286
+      "win_prob": 0.6275
      },
      {
       "away": {
-       "live_projected": 133.42,
+       "live_projected": 126.57,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -27260,7 +27260,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4371
+      "win_prob": 0.4948
      },
      {
       "away": {
@@ -28481,7 +28481,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5021
+      "win_prob": 0.502
      },
      {
       "away": {
@@ -28525,7 +28525,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4643
+      "win_prob": 0.4645
      },
      {
       "away": {
@@ -28569,11 +28569,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6273
+      "win_prob": 0.6262
      },
      {
       "away": {
-       "live_projected": 133.26,
+       "live_projected": 126.51,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -28613,7 +28613,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4365
+      "win_prob": 0.4933
      },
      {
       "away": {
@@ -29833,7 +29833,7 @@
       },
       "index": 1,
       "matchup_id": "w1.m1",
-      "win_prob": 0.5021
+      "win_prob": 0.502
      },
      {
       "away": {
@@ -29877,7 +29877,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4643
+      "win_prob": 0.4645
      },
      {
       "away": {
@@ -29921,11 +29921,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6273
+      "win_prob": 0.6262
      },
      {
       "away": {
-       "live_projected": 133.26,
+       "live_projected": 126.51,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -29965,7 +29965,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4365
+      "win_prob": 0.4933
      },
      {
       "away": {
@@ -31230,7 +31230,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.463
+      "win_prob": 0.4633
      },
      {
       "away": {
@@ -31274,11 +31274,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6258
+      "win_prob": 0.6247
      },
      {
       "away": {
-       "live_projected": 133.09,
+       "live_projected": 126.45,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -31318,7 +31318,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4358
+      "win_prob": 0.4918
      },
      {
       "away": {
@@ -31343,7 +31343,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4433
+      "win_prob": 0.4434
      }
     ],
     "partial": false,
@@ -32617,7 +32617,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.463
+      "win_prob": 0.4633
      },
      {
       "away": {
@@ -32661,11 +32661,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6258
+      "win_prob": 0.6247
      },
      {
       "away": {
-       "live_projected": 133.09,
+       "live_projected": 126.45,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -32705,7 +32705,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.513
+      "win_prob": 0.5686
      },
      {
       "away": {
@@ -32730,7 +32730,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4433
+      "win_prob": 0.4434
      }
     ],
     "partial": false,
@@ -34039,7 +34039,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4619
+      "win_prob": 0.4621
      },
      {
       "away": {
@@ -34083,11 +34083,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6246
+      "win_prob": 0.6236
      },
      {
       "away": {
-       "live_projected": 132.95,
+       "live_projected": 126.39,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -34127,7 +34127,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5124
+      "win_prob": 0.5674
      },
      {
       "away": {
@@ -34152,7 +34152,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4429
+      "win_prob": 0.443
      }
     ],
     "partial": false,
@@ -35442,7 +35442,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4619
+      "win_prob": 0.4621
      },
      {
       "away": {
@@ -35486,11 +35486,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6246
+      "win_prob": 0.6236
      },
      {
       "away": {
-       "live_projected": 132.95,
+       "live_projected": 126.39,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -35530,7 +35530,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5124
+      "win_prob": 0.5674
      },
      {
       "away": {
@@ -35555,7 +35555,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4429
+      "win_prob": 0.443
      }
     ],
     "partial": false,
@@ -36846,7 +36846,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4617
+      "win_prob": 0.462
      },
      {
       "away": {
@@ -36890,11 +36890,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6244
+      "win_prob": 0.6233
      },
      {
       "away": {
-       "live_projected": 132.92,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -36934,7 +36934,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5124
+      "win_prob": 0.5673
      },
      {
       "away": {
@@ -36959,7 +36959,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -38249,7 +38249,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4617
+      "win_prob": 0.462
      },
      {
       "away": {
@@ -38293,11 +38293,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6244
+      "win_prob": 0.6233
      },
      {
       "away": {
-       "live_projected": 132.92,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -38337,7 +38337,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5124
+      "win_prob": 0.5673
      },
      {
       "away": {
@@ -38362,7 +38362,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -39658,7 +39658,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4618
      },
      {
       "away": {
@@ -39702,11 +39702,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6243
+      "win_prob": 0.6232
      },
      {
       "away": {
-       "live_projected": 132.91,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -39746,7 +39746,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5123
+      "win_prob": 0.5671
      },
      {
       "away": {
@@ -39771,7 +39771,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -41066,7 +41066,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4618
      },
      {
       "away": {
@@ -41110,11 +41110,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6243
+      "win_prob": 0.6232
      },
      {
       "away": {
-       "live_projected": 132.91,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -41154,7 +41154,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5123
+      "win_prob": 0.5671
      },
      {
       "away": {
@@ -41179,7 +41179,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -42474,7 +42474,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4618
      },
      {
       "away": {
@@ -42518,11 +42518,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6243
+      "win_prob": 0.6232
      },
      {
       "away": {
-       "live_projected": 132.91,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -42562,7 +42562,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5123
+      "win_prob": 0.5671
      },
      {
       "away": {
@@ -42587,7 +42587,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -43876,7 +43876,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4618
      },
      {
       "away": {
@@ -43920,11 +43920,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6243
+      "win_prob": 0.6232
      },
      {
       "away": {
-       "live_projected": 132.91,
+       "live_projected": 126.38,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -43964,7 +43964,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5123
+      "win_prob": 0.5671
      },
      {
       "away": {
@@ -43989,7 +43989,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4427
+      "win_prob": 0.4428
      }
     ],
     "partial": false,
@@ -45289,7 +45289,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5454
+      "win_prob": 0.5452
      },
      {
       "away": {
@@ -45333,7 +45333,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4614
+      "win_prob": 0.4616
      },
      {
       "away": {
@@ -45377,11 +45377,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6241
+      "win_prob": 0.623
      },
      {
       "away": {
-       "live_projected": 132.88,
+       "live_projected": 126.37,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -45421,7 +45421,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5122
+      "win_prob": 0.5669
      },
      {
       "away": {
@@ -46745,7 +46745,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5454
+      "win_prob": 0.5452
      },
      {
       "away": {
@@ -46789,7 +46789,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4614
+      "win_prob": 0.4616
      },
      {
       "away": {
@@ -46833,11 +46833,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6241
+      "win_prob": 0.623
      },
      {
       "away": {
-       "live_projected": 132.88,
+       "live_projected": 126.37,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -46877,7 +46877,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5122
+      "win_prob": 0.5669
      },
      {
       "away": {
@@ -48201,7 +48201,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5441
+      "win_prob": 0.5439
      },
      {
       "away": {
@@ -48245,7 +48245,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4601
+      "win_prob": 0.4603
      },
      {
       "away": {
@@ -48289,11 +48289,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6226
+      "win_prob": 0.6215
      },
      {
       "away": {
-       "live_projected": 132.71,
+       "live_projected": 126.3,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -48333,7 +48333,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5116
+      "win_prob": 0.5654
      },
      {
       "away": {
@@ -48358,7 +48358,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.442
+      "win_prob": 0.4421
      }
     ],
     "partial": false,
@@ -49657,7 +49657,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5441
+      "win_prob": 0.5439
      },
      {
       "away": {
@@ -49701,7 +49701,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4601
+      "win_prob": 0.4603
      },
      {
       "away": {
@@ -49745,11 +49745,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6226
+      "win_prob": 0.6215
      },
      {
       "away": {
-       "live_projected": 132.71,
+       "live_projected": 126.3,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -49789,7 +49789,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5116
+      "win_prob": 0.5654
      },
      {
       "away": {
@@ -49814,7 +49814,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.442
+      "win_prob": 0.4421
      }
     ],
     "partial": false,
@@ -51113,7 +51113,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5428
+      "win_prob": 0.5425
      },
      {
       "away": {
@@ -51157,7 +51157,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4585
+      "win_prob": 0.4588
      },
      {
       "away": {
@@ -51201,11 +51201,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6209
+      "win_prob": 0.6198
      },
      {
       "away": {
-       "live_projected": 132.51,
+       "live_projected": 126.23,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -51245,7 +51245,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5109
+      "win_prob": 0.5637
      },
      {
       "away": {
@@ -51270,7 +51270,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4413
+      "win_prob": 0.4414
      }
     ],
     "partial": false,
@@ -52569,7 +52569,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5428
+      "win_prob": 0.5425
      },
      {
       "away": {
@@ -52613,7 +52613,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4585
+      "win_prob": 0.4588
      },
      {
       "away": {
@@ -52657,11 +52657,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6209
+      "win_prob": 0.6198
      },
      {
       "away": {
-       "live_projected": 132.51,
+       "live_projected": 126.23,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -52701,7 +52701,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5109
+      "win_prob": 0.5637
      },
      {
       "away": {
@@ -52726,7 +52726,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4413
+      "win_prob": 0.4414
      }
     ],
     "partial": false,
@@ -54025,7 +54025,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5411
+      "win_prob": 0.5409
      },
      {
       "away": {
@@ -54069,7 +54069,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4569
+      "win_prob": 0.4572
      },
      {
       "away": {
@@ -54113,11 +54113,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.619
+      "win_prob": 0.6179
      },
      {
       "away": {
-       "live_projected": 132.29,
+       "live_projected": 126.14,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -54157,7 +54157,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5101
+      "win_prob": 0.5619
      },
      {
       "away": {
@@ -55481,7 +55481,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5411
+      "win_prob": 0.5409
      },
      {
       "away": {
@@ -55525,7 +55525,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4569
+      "win_prob": 0.4572
      },
      {
       "away": {
@@ -55569,11 +55569,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.619
+      "win_prob": 0.6179
      },
      {
       "away": {
-       "live_projected": 132.29,
+       "live_projected": 126.14,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -55613,7 +55613,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5101
+      "win_prob": 0.5619
      },
      {
       "away": {
@@ -56937,7 +56937,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5409
+      "win_prob": 0.5407
      },
      {
       "away": {
@@ -56981,7 +56981,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4566
+      "win_prob": 0.4568
      },
      {
       "away": {
@@ -57025,11 +57025,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6187
+      "win_prob": 0.6176
      },
      {
       "away": {
-       "live_projected": 132.25,
+       "live_projected": 126.13,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -57069,7 +57069,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.51
+      "win_prob": 0.5615
      },
      {
       "away": {
@@ -57094,7 +57094,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4404
+      "win_prob": 0.4405
      }
     ],
     "partial": false,
@@ -58393,7 +58393,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5409
+      "win_prob": 0.5407
      },
      {
       "away": {
@@ -58437,7 +58437,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4566
+      "win_prob": 0.4568
      },
      {
       "away": {
@@ -58481,11 +58481,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6187
+      "win_prob": 0.6176
      },
      {
       "away": {
-       "live_projected": 132.25,
+       "live_projected": 126.13,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -58525,7 +58525,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.51
+      "win_prob": 0.5615
      },
      {
       "away": {
@@ -58550,7 +58550,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4404
+      "win_prob": 0.4405
      }
     ],
     "partial": false,
@@ -59849,7 +59849,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5395
+      "win_prob": 0.5393
      },
      {
       "away": {
@@ -59893,7 +59893,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4551
+      "win_prob": 0.4554
      },
      {
       "away": {
@@ -59937,11 +59937,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6171
+      "win_prob": 0.616
      },
      {
       "away": {
-       "live_projected": 132.06,
+       "live_projected": 126.06,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -59981,7 +59981,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5093
+      "win_prob": 0.5599
      },
      {
       "away": {
@@ -60006,7 +60006,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4397
+      "win_prob": 0.4398
      }
     ],
     "partial": false,
@@ -61305,7 +61305,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5395
+      "win_prob": 0.5393
      },
      {
       "away": {
@@ -61349,7 +61349,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4551
+      "win_prob": 0.4554
      },
      {
       "away": {
@@ -61393,11 +61393,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6171
+      "win_prob": 0.616
      },
      {
       "away": {
-       "live_projected": 132.06,
+       "live_projected": 126.06,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -61437,7 +61437,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5093
+      "win_prob": 0.5599
      },
      {
       "away": {
@@ -61462,7 +61462,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4397
+      "win_prob": 0.4398
      }
     ],
     "partial": false,
@@ -62761,7 +62761,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5391
+      "win_prob": 0.5389
      },
      {
       "away": {
@@ -62805,7 +62805,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4547
+      "win_prob": 0.455
      },
      {
       "away": {
@@ -62849,11 +62849,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6166
+      "win_prob": 0.6155
      },
      {
       "away": {
-       "live_projected": 132.01,
+       "live_projected": 126.04,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -62893,7 +62893,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5091
+      "win_prob": 0.5594
      },
      {
       "away": {
@@ -62918,7 +62918,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4395
+      "win_prob": 0.4396
      }
     ],
     "partial": false,
@@ -64217,7 +64217,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5391
+      "win_prob": 0.5389
      },
      {
       "away": {
@@ -64261,7 +64261,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4547
+      "win_prob": 0.455
      },
      {
       "away": {
@@ -64305,11 +64305,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6166
+      "win_prob": 0.6155
      },
      {
       "away": {
-       "live_projected": 132.01,
+       "live_projected": 126.04,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -64349,7 +64349,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5091
+      "win_prob": 0.5594
      },
      {
       "away": {
@@ -64374,7 +64374,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4395
+      "win_prob": 0.4396
      }
     ],
     "partial": false,
@@ -65673,7 +65673,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5375
+      "win_prob": 0.5372
      },
      {
       "away": {
@@ -65717,7 +65717,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.453
+      "win_prob": 0.4533
      },
      {
       "away": {
@@ -65761,11 +65761,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6147
+      "win_prob": 0.6136
      },
      {
       "away": {
-       "live_projected": 131.78,
+       "live_projected": 125.95,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -65805,7 +65805,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5083
+      "win_prob": 0.5575
      },
      {
       "away": {
@@ -67129,7 +67129,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5375
+      "win_prob": 0.5372
      },
      {
       "away": {
@@ -67173,7 +67173,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.453
+      "win_prob": 0.4533
      },
      {
       "away": {
@@ -67217,11 +67217,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6147
+      "win_prob": 0.6136
      },
      {
       "away": {
-       "live_projected": 131.78,
+       "live_projected": 125.95,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -67261,7 +67261,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5083
+      "win_prob": 0.5575
      },
      {
       "away": {
@@ -68585,7 +68585,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5371
+      "win_prob": 0.5368
      },
      {
       "away": {
@@ -68629,7 +68629,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4525
+      "win_prob": 0.4529
      },
      {
       "away": {
@@ -68673,11 +68673,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6142
+      "win_prob": 0.6131
      },
      {
       "away": {
-       "live_projected": 131.73,
+       "live_projected": 125.93,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -68717,7 +68717,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.508
+      "win_prob": 0.5571
      },
      {
       "away": {
@@ -68742,7 +68742,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4385
+      "win_prob": 0.4386
      }
     ],
     "partial": false,
@@ -70041,7 +70041,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5371
+      "win_prob": 0.5368
      },
      {
       "away": {
@@ -70085,7 +70085,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4525
+      "win_prob": 0.4529
      },
      {
       "away": {
@@ -70129,11 +70129,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6142
+      "win_prob": 0.6131
      },
      {
       "away": {
-       "live_projected": 131.73,
+       "live_projected": 125.93,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -70173,7 +70173,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.508
+      "win_prob": 0.5571
      },
      {
       "away": {
@@ -70198,7 +70198,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4385
+      "win_prob": 0.4386
      }
     ],
     "partial": false,
@@ -71497,7 +71497,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5368
+      "win_prob": 0.5366
      },
      {
       "away": {
@@ -71541,7 +71541,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4522
+      "win_prob": 0.4525
      },
      {
       "away": {
@@ -71585,11 +71585,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6138
+      "win_prob": 0.6127
      },
      {
       "away": {
-       "live_projected": 131.69,
+       "live_projected": 125.91,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -71629,7 +71629,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.508
+      "win_prob": 0.5568
      },
      {
       "away": {
@@ -71654,7 +71654,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4384
+      "win_prob": 0.4385
      }
     ],
     "partial": false,
@@ -72988,7 +72988,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5368
+      "win_prob": 0.5366
      },
      {
       "away": {
@@ -73032,7 +73032,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4522
+      "win_prob": 0.4525
      },
      {
       "away": {
@@ -73076,11 +73076,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6138
+      "win_prob": 0.6127
      },
      {
       "away": {
-       "live_projected": 131.69,
+       "live_projected": 125.91,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -73120,7 +73120,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.508
+      "win_prob": 0.5568
      },
      {
       "away": {
@@ -73145,7 +73145,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4384
+      "win_prob": 0.4385
      }
     ],
     "partial": false,
@@ -74496,7 +74496,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5357
+      "win_prob": 0.5355
      },
      {
       "away": {
@@ -74540,7 +74540,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4632
+      "win_prob": 0.4634
      },
      {
       "away": {
@@ -74584,11 +74584,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6124
+      "win_prob": 0.6113
      },
      {
       "away": {
-       "live_projected": 131.53,
+       "live_projected": 125.85,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -74628,7 +74628,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5074
+      "win_prob": 0.5554
      },
      {
       "away": {
@@ -74653,7 +74653,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4378
+      "win_prob": 0.4379
      }
     ],
     "partial": false,
@@ -76003,7 +76003,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5357
+      "win_prob": 0.5355
      },
      {
       "away": {
@@ -76047,7 +76047,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4632
+      "win_prob": 0.4634
      },
      {
       "away": {
@@ -76091,11 +76091,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6124
+      "win_prob": 0.6113
      },
      {
       "away": {
-       "live_projected": 131.53,
+       "live_projected": 125.85,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -76135,7 +76135,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5074
+      "win_prob": 0.5554
      },
      {
       "away": {
@@ -76160,7 +76160,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4378
+      "win_prob": 0.4379
      }
     ],
     "partial": false,
@@ -77510,7 +77510,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5341
+      "win_prob": 0.5339
      },
      {
       "away": {
@@ -77554,7 +77554,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4619
      },
      {
       "away": {
@@ -77598,11 +77598,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6106
+      "win_prob": 0.6096
      },
      {
       "away": {
-       "live_projected": 131.32,
+       "live_projected": 125.77,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -77642,7 +77642,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5066
+      "win_prob": 0.5536
      },
      {
       "away": {
@@ -77667,7 +77667,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4371
+      "win_prob": 0.4372
      }
     ],
     "partial": false,
@@ -79017,7 +79017,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5341
+      "win_prob": 0.5339
      },
      {
       "away": {
@@ -79061,7 +79061,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4616
+      "win_prob": 0.4619
      },
      {
       "away": {
@@ -79105,11 +79105,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6106
+      "win_prob": 0.6096
      },
      {
       "away": {
-       "live_projected": 131.32,
+       "live_projected": 125.77,
        "name": "Play Action",
        "points": 0.0,
        "projected": 138.5,
@@ -79149,7 +79149,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.5066
+      "win_prob": 0.5536
      },
      {
       "away": {
@@ -79174,7 +79174,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4371
+      "win_prob": 0.4372
      }
     ],
     "partial": false,
@@ -80559,7 +80559,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5331
+      "win_prob": 0.5329
      },
      {
       "away": {
@@ -80603,7 +80603,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4604
+      "win_prob": 0.4606
      },
      {
       "away": {
@@ -80647,11 +80647,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6093
+      "win_prob": 0.6082
      },
      {
       "away": {
-       "live_projected": 140.17,
+       "live_projected": 134.72,
        "name": "Play Action",
        "points": 9.0,
        "projected": 138.5,
@@ -80691,7 +80691,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.429
+      "win_prob": 0.4757
      },
      {
       "away": {
@@ -80716,7 +80716,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4366
+      "win_prob": 0.4367
      }
     ],
     "partial": false,
@@ -82100,7 +82100,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5331
+      "win_prob": 0.5329
      },
      {
       "away": {
@@ -82144,7 +82144,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4604
+      "win_prob": 0.4606
      },
      {
       "away": {
@@ -82188,11 +82188,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6093
+      "win_prob": 0.6082
      },
      {
       "away": {
-       "live_projected": 140.17,
+       "live_projected": 134.72,
        "name": "Play Action",
        "points": 9.0,
        "projected": 138.5,
@@ -82232,7 +82232,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.429
+      "win_prob": 0.4757
      },
      {
       "away": {
@@ -82257,7 +82257,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4366
+      "win_prob": 0.4367
      }
     ],
     "partial": false,
@@ -83640,7 +83640,7 @@
       },
       "leader": "1",
       "matchup_id": "w1.m1",
-      "win_prob": 0.5317
+      "win_prob": 0.5315
      },
      {
       "away": {
@@ -83684,7 +83684,7 @@
       },
       "leader": "2",
       "matchup_id": "w1.m2",
-      "win_prob": 0.4589
+      "win_prob": 0.4592
      },
      {
       "away": {
@@ -83728,11 +83728,11 @@
       },
       "leader": "3",
       "matchup_id": "w1.m3",
-      "win_prob": 0.6076
+      "win_prob": 0.6066
      },
      {
       "away": {
-       "live_projected": 139.98,
+       "live_projected": 134.64,
        "name": "Play Action",
        "points": 9.0,
        "projected": 138.5,
@@ -83772,7 +83772,7 @@
       },
       "leader": "5",
       "matchup_id": "w1.m4",
-      "win_prob": 0.4282
+      "win_prob": 0.4741
      },
      {
       "away": {
@@ -83797,7 +83797,7 @@
       },
       "index": 5,
       "matchup_id": "w1.m5",
-      "win_prob": 0.4359
+      "win_prob": 0.436
      }
     ],
     "partial": false,
