@@ -30,3 +30,9 @@ updates:
         patterns:
           - "org.jetbrains.kotlin*"
           - "org.jetbrains.kotlinx*"
+    ignore:
+      # CodeQL's Kotlin extractor supports only Kotlin < 2.4.30 (CodeQL 2.27.7);
+      # on 2.5.0 the java-kotlin analysis fails to build. Drop this once a
+      # CodeQL release supports 2.5 (github/codeql#23167, #23511).
+      - dependency-name: "org.jetbrains.kotlin*"
+        versions: [">= 2.4.30"]
